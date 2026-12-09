@@ -4,6 +4,7 @@ From Python fundamentals to building your own Retrieval-Augmented Generation (RA
 
 ### Notes/Resources Link: https://cobalt-flannel-e18.notion.site/GenAI-3d8688695e47807d9cd8d8439bf97e82?source=copy_link
 ### Self Learning Resource: CampusX: https://www.youtube.com/watch?v=pSVk-5WemQ0&list=PLKnIA16_RmvaTbihpo4MtzVm4XOQa0ER0
+### Claude Notes: https://claude.ai/artifact/867dgn8RxVuHbsuuWpFdmW#6192e4fe-c825
 
 ---
 
