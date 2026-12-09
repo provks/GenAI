@@ -1,0 +1,21 @@
+Business Statistics - Notes
+
+Mean is the average of all values.
+
+Median is the middle value after sorting.
+Mode is the value that appears most often.
+Example: 2, 4, 4, 7,9
+
+Mean = 5.2. Median = 4 Mode = 4
+
+Logical Reasoning - Notes
+
+A premise is a statement we accept as true.
+A conclusion follows from the premises.
+
+All managers are graduates.
+
+Riya is a manager.
+
+Therefore, Riya is a graduate.
+
