@@ -1,0 +1,11 @@
+pypdf 
+pandas 
+openpyxl 
+python-dotenv 
+langchain-text-splitters 
+langchain-google-genai 
+langchain-community
+langchain
+langchain-core
+langchain-ollama
+langchain-chroma
